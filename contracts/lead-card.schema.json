@@ -1,0 +1,594 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DEX internal five-section lead card, version 1",
+  "type": "object",
+  "properties": {
+    "prospect_details": {
+      "type": "object",
+      "properties": {
+        "date_of_call": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "format": "date"
+        },
+        "time_of_call": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "pattern": "^[0-9]{2,}:[0-5][0-9]:[0-5][0-9]$"
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "email": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "phone_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "accounts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "value"
+            ]
+          }
+        },
+        "address": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "family_details": {
+          "type": "object",
+          "properties": {
+            "spouse": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "children": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "spouse",
+            "children"
+          ]
+        },
+        "work_history": {
+          "type": "object",
+          "properties": {
+            "current_job": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "company": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "years_experience": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "current_job",
+            "company",
+            "years_experience"
+          ]
+        },
+        "preferences": {
+          "type": "object",
+          "properties": {
+            "preferred_metal": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "wants_home_delivery": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "interested_in_IRA_rollover": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "preferred_metal",
+            "wants_home_delivery",
+            "interested_in_IRA_rollover"
+          ]
+        },
+        "call_summary": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "financial_capability_level": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "date_of_call",
+        "time_of_call",
+        "duration",
+        "name",
+        "email",
+        "phone_number",
+        "accounts",
+        "address",
+        "family_details",
+        "work_history",
+        "preferences",
+        "call_summary",
+        "notes",
+        "financial_capability_level"
+      ]
+    },
+    "psychological_analysis": {
+      "type": "object",
+      "properties": {
+        "hot_buttons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "motivations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "concerns": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "psychological_barriers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "positive_responses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "negative_responses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "decision_making_process": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "trust_level": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "urgency_level": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "interest_level": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "tone_analysis": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "psychological_profile": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "sentiment_analysis": {
+          "type": "object",
+          "properties": {
+            "overall_sentiment": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "overall_sentiment"
+          ]
+        },
+        "reason_for_interest": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "prospect_score": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 200
+        },
+        "rationale": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "hot_buttons",
+        "motivations",
+        "concerns",
+        "psychological_barriers",
+        "positive_responses",
+        "negative_responses",
+        "decision_making_process",
+        "trust_level",
+        "urgency_level",
+        "interest_level",
+        "tone_analysis",
+        "psychological_profile",
+        "sentiment_analysis",
+        "reason_for_interest",
+        "prospect_score",
+        "rationale"
+      ]
+    },
+    "custom_action_plan": {
+      "type": "object",
+      "properties": {
+        "follow_up_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "urgency_creation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "closing_strategy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "emails_to_send": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "todo_list": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "rapport_building_suggestions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "things_to_avoid": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "custom_urgency_strategy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "follow_up_date",
+        "urgency_creation",
+        "closing_strategy",
+        "emails_to_send",
+        "todo_list",
+        "rapport_building_suggestions",
+        "things_to_avoid",
+        "custom_urgency_strategy"
+      ]
+    },
+    "salesperson_performance_metrics": {
+      "type": "object",
+      "properties": {
+        "speaking_time_distribution": {
+          "type": "object",
+          "properties": {
+            "salesperson": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "prospect": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "salesperson",
+            "prospect"
+          ]
+        },
+        "question_to_statement_ratio": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "closing_techniques_effectiveness": {
+          "type": "object",
+          "properties": {
+            "attempted_closes": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "successful_closes": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "attempted_closes",
+            "successful_closes"
+          ]
+        },
+        "additional_feedback": {
+          "type": "object",
+          "properties": {
+            "strengths": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "weaknesses": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "coaching_recommendations": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "strengths",
+            "weaknesses",
+            "coaching_recommendations"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "speaking_time_distribution",
+        "question_to_statement_ratio",
+        "closing_techniques_effectiveness",
+        "additional_feedback"
+      ]
+    },
+    "follow_up_scheduling": {
+      "type": "object",
+      "properties": {
+        "eventname": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "value1": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "value2": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "value3": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "occuredat": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "format": "date-time",
+          "pattern": "Z$"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "eventname",
+        "value1",
+        "value2",
+        "value3",
+        "occuredat"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "prospect_details",
+    "psychological_analysis",
+    "custom_action_plan",
+    "salesperson_performance_metrics",
+    "follow_up_scheduling"
+  ]
+}

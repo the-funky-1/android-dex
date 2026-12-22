@@ -1,0 +1,234 @@
+Build DEX by digi-DEX as a native Android phone app. Read the supplied DEX plan as the controlling specification. Inspect the existing files first. Preserve compiling work, identifiers, signing and authorized configuration. Summarize the gap, then implement milestone A in this turn. Do not return only a design or a plan.
+
+Use Kotlin, one activity, one app module, Jetpack Compose Material 3, repositories, ViewModels and StateFlow. Keep Today, Inbox and Team as the only bottom tabs. Make the customer lead card the core domain object. DEX should remember exactly what the buyer said, which answers helped, what remains unresolved, who decides and what each side promised. Every recommendation needs a reason, example and evidence. Preserve the original five JSON sections and every original key including occuredat. No live sales coaching. Separate rep coaching, customer-safe content and restricted data.
+
+Start with an isolated, labeled demo using the two calls in section 2. Show the first call, apply the second, inspect the quote behind a field, correct an inference, show the change on the next call, decline or complete a human-selected handoff, approve a draft, and confirm or decline a calendar time. Keep all twelve modules in the design. Do not add prospecting, cold campaigns, YouTube analysis or a separate AI dashboard. Never connect or bill a service in demo mode.
+
+Use interfaces for external systems. Server credentials, signed webhooks, mailbox OAuth, durable automations, model jobs and provider writes belong to the companion server. Do not put secrets or a server in the Android project. If a dependency cannot build, preserve the working demo and document the exact blocker and Android Studio export step. Run available build and test tasks. Return changed paths, proof, failures, untested items and the next milestone. Do not claim live integration from a simulated event.
+
+This prompt is self-contained. If the plan is absent, implement this first slice with the following acceptance criteria and source conversations. Preserve interfaces for later live integrations. Use fictional customer data only.
+
+Create a Today card for Maya, Inbox with one chronological timeline per customer and a Team list with presence and a manager-only overdue item. Tap the card to expand What changed, What they need to see, What we tried, Who decides, Who owes what, and Next move. Show why and sample words with the recommendation. A quote opens at its source. A rep can correct a proposed inference and see the earlier version. Keep the first screen brief. No screen that looks like a generic pipeline dashboard.
+
+Demonstrate the supplied events one at a time in debug mode. On C1, preserve the no-text preference. E1 records sending only. H1 transfers responsibility to Alex with Kelvin credited. C2 replaces price with a proof request as the main issue. E2 confirms one date. A repeated event must be harmless. Add a separate demo for a closer declining or accepting without changing history unless a handoff completes. Show an after-call review where internal save cannot send a message. Use local state and isolated demo storage and make it easy to reset. Disable connected controls with a visible setup reason.
+
+## 1. Product boundary
+
+The customer organization supplies its leads. Start at a referral, inbound call, existing mailbox exchange, form submission, assigned record, manual addition, approved import or CRM sync. End with an accountable next action, a reason to wait, a documented outcome or a contact restriction. A returning customer keeps their history across owners and deals.
+
+One rep can work alone. A remote floor can split opener, closer and manager duties. The company retains its numbers, customer history and deal credit when a rep leaves. Only authorized team members can access a record.
+
+| Required capability | Rep experience | First result to prove |
+|---|---|---|
+| CRM | Open a person and see their buying decision | Two deals under one person keep their own terms and blockers |
+| Persistent customer memory | See what changed, with sources | A new condition replaces a stale brief while the original quote remains available |
+| Automated pre-sale deliverables | A requested comparison or sample appears ready for review | Each claim traces to approved material and the buyer's stated requirement |
+| General executive assistant | Ask DEX in text or voice about the day, records, documents or team | A scoped answer links to its sources and proposed actions are reviewable |
+| AI receptionist | A company line answers, routes, takes messages and books | A declined handoff leaves a usable callback request |
+| Automated follow-up | DEX stages or completes the next steps | A promise generates one owned task and pauses when a new reply changes the situation |
+| Sales floor management | Manage assignments, coverage, transfers and outcomes | One owner survives a failed transfer and opener credit survives a successful one |
+| Telephony and messaging | Use the company line for calls, SMS and MMS | A physical phone rings when locked and messages reconcile in one history |
+| AI email infrastructure | Read, classify, draft, reply, attach and track | A response flows back into the same deal and cancels obsolete scheduled work |
+| Contact enrichment | Confirm missing identity and business details | Conflicting results remain suggestions with provider and date |
+| Automatic appointments and reminders | Confirm a time once and let DEX handle the calendar | A reschedule replaces the old reminders and preserves the source of the agreement |
+| Post-call sales coaching | Review a specific moment after the call | The rep sees a quote, why it mattered, and better words to try |
+
+**Excluded** — No prospect discovery, bulk lead purchases, signal scanning, cold sequences, domain rotation, channel audits, autonomous outbound dialing, live objection prompts, IVR front-running, rep-facing autonomy matrix or ROI calculator. Enrichment and deliverables operate on an existing relationship. All twelve capabilities above remain in scope across the milestones.
+
+## 2. The test conversation
+
+Use this fictional case as the baseline for every build. The buyer is Maya Chen at Northline Dental. Kelvin is the opener. Alex is the closer. The product is weekend call coverage. The tenant uses America/Los_Angeles. The sample price and people are fictional.
+
+**Monday, January 11, 2027 · 9:00 AM Pacific · Call C1**
+
+| Source | Speaker | Words |
+|---|---|---|
+| C1.1 · 00:08 | Maya | “On Saturdays, calls sit until Monday. By then some people have booked elsewhere.” |
+| C1.2 · 00:23 | Maya | “If setup is under $2,000, I'll put it in front of Sam. She signs.” |
+| C1.3 · 00:38 | Kelvin | “I'll email an itemized quote by four Pacific today.” |
+| C1.4 · 00:49 | Maya | “Email it to me only. Don't text me.” |
+| E1 · 3:10 PM | Mail provider | Sent Items contains the approved quote Q17 showing $1,800 setup. No delivery receipt. |
+
+**H1 · January 12 at 10:58 AM Pacific** — A manager records an authorized reassignment to Alex. Kelvin retains opener credit. Replay the successful and declined live transfer scenarios separately from this historical example.
+
+**Tuesday, January 12 · 11:00 AM Pacific · Call C2**
+
+| Source | Speaker | Words |
+|---|---|---|
+| C2.1 · 00:12 | Maya | “Sam saw the quote. The setup price works. She won't sign until we see a Saturday call go to backup.” |
+| C2.2 · 00:26 | Alex | “We can route it to a second rep.” |
+| C2.3 · 00:32 | Maya | “Can you show us? A diagram won't do it.” |
+| C2.4 · 00:44 | Alex | “I'll send you a short test plan by three Pacific today.” |
+| C2.5 · 00:54 | Maya | “Thursday morning might work. Let me ask Sam.” |
+
+### What a closer should see in five seconds
+
+> **Maya Chen · Northline Dental**  
+> Sam signs. Maya says setup is acceptable. They need to watch a missed Saturday call reach a backup rep. A diagram will not answer that question.  
+> **You owe Maya** a test plan by 3 PM Pacific today. Email Maya only. Thursday is tentative.  
+> **Ask** “Could you and Sam try a test call Thursday at 10 Pacific? We'll let the first phone ring out so you can hear the backup answer.”
+
+Why ask this? Maya requested a demonstration after Alex explained the feature. A real test would let both people check the one remaining condition they named. Thursday at 10 is a suggestion. The system must have zero confirmed appointments at this point.
+
+### What changes inside the record
+
+| Field | After C1 | After C2 |
+|---|---|---|
+| Reason to act | Weekend callers book elsewhere | Unchanged |
+| Buying condition | Setup below $2,000 earns a review | Price acceptable per Maya. A live backup test remains open |
+| Who decides | Sam signs, per Maya | Sam has seen the quote, per Maya. No direct assent from Sam |
+| What the rep tried | Itemized quote | Verbal explanation |
+| Buyer response | Receipt unconfirmed at E1 | Quote addressed price. Explanation did not satisfy proof request |
+| Our promises | Send Q17 by 4 PM. Sent at 3:10 PM | Send test plan by 3 PM. Still open |
+| Buyer promises | Conditional review only | Ask Sam about Thursday. No time agreed |
+| Channel limits | Maya only by email. SMS blocked | Still in force, even after reassignment |
+| Unknown | Cost of missed calls and total budget | Same unknowns. No invented loss estimate or total budget |
+
+**Third event for the scheduler** — At 12:05 PM on January 12 Maya emails, “Yes, Thursday the 14th at 10 AM Pacific for 15 minutes. Send the invite only to me.” With scheduling enabled, verify availability, create one January 14 event at 18:00–18:15 UTC and send the invite to Maya alone. Keep the separate test-plan promise open. A replay creates nothing new. If the slot was taken, offer alternatives and do not say booked.
+
+**A second industry** — In a metals call, “I have $150,000 in my 401(k), but I'd only consider moving $20,000. I want to know what I'd receive if I sold it back” creates three separate entries. Record a restricted self-reported account value, a tentative amount under consideration, and an unresolved request for a resale illustration. Available cash, authorization to move funds and an agreed purchase are unknown. Provide an approved illustration with dated inputs or ask for missing inputs. Explain why the distinction matters and give usable words such as “Would comparing today's purchase and resale figures answer your question?” Never invent a price, promise a return or treat holdings as order size.
+
+These are the core customer memory field definitions. Build domain models for them and render the relevant subset for the demo.
+
+### Custom fields that drive the next conversation
+
+These are proposed product fields. Keep the stable IDs when a company changes the display names. Each row can have multiple entries when different people, offers or topics are involved.
+
+| Field ID and shape | What to capture | How the app uses it |
+|---|---|---|
+| `buyer_words[]` | Verbatim phrase, speaker, timestamp and topic | Quote the buyer accurately. Link to the source rather than smoothing over important wording |
+| `reason_for_change` | Current situation, trigger, desired result and consequence of waiting | Reopen on the buyer's objective. “What usually happens to Saturday calls?” |
+| `impact_evidence[]` | Quantity, unit, window, source and whether measured or estimated | Distinguish a reported problem from a quantified loss. Keep dollars unknown until supported |
+| `review_conditions[]` | If X happens, person Y agrees only to step Z | “I'll show Sam” advances review. A purchase is still undecided |
+| `decision_conditions[]` | Person, condition, proof required, acceptance test, status, blocker priority | Put an unmet requirement above a generic follow-up |
+| `decision_roles[]` | Person, role, influence, sign-off authority, permission to contact and who reported it | Bring the right person into a discussion without contacting someone merely mentioned |
+| `decision_sequence[]` | Ordered steps, dependent person, gate, expected date and completion evidence | Show what must happen between a quote and a decision |
+| `proof_preferences[]` | Evidence requested, evidence rejected, reason and applicable topic | Choose the deliverable format. A buyer asking for a live test should not get another brochure |
+| `objection_history[]` | Stated objection or possible concern, response attempted, immediate buyer reaction, next test and state | Preserve what failed. Silence and a rep's assurance cannot close an objection |
+| `trust_by_subject[]` | Product, rep, company or process, evidence for and against confidence and change since last interaction | Keep enthusiasm for a feature separate from confidence in delivery |
+| `response_patterns[]` | What was said or shown, buyer's next words or behavior, interpretation and repeatability | Identify what resonated without treating a single reaction as a permanent personality trait |
+| `financial_scope[]` | Amount, currency, category, owner, as-of date, qualifier and confidence | Distinguish holdings, accessible amount, review threshold, budget, quote, authorized spend and signed value |
+| `offer_history[]` | Offer version, product, approved terms, quoted amount, expiration source, recipient and reaction | Prevent a new rep from contradicting a previous offer |
+| `timing_basis[]` | External event, exact words, hard deadline versus preference, time zone, source and expiration | Separate a real buying window from urgency invented by a rep or model |
+| `relationship_context[]` | Relevant volunteered context, preferred form of address, important people, boundaries and review date | Maintain continuity with discretion. Do not use a family difficulty as sales pressure |
+| `contact_rules[]` | Channel, scope, permitted recipients, preferred times, consent source and current restriction | Gate every send and call. A preference cannot override an opt-out |
+| `commitments[]` | Owing party, beneficiary, exact promise, condition, owner, due time, state and completion evidence | Track our obligations separately from theirs. Delivery and buyer acceptance are different events |
+| `open_questions[]` | Missing detail, why it matters, who can answer, best question and last attempt | Avoid repeated discovery and guesses |
+| `change_log[]` | Prior value, replacement, cause, source, time and whether disputed | Show “What changed?” and make the change reversible |
+| `next_move[]` | Action, reason, example words, evidence, owner, timing, prerequisite, stop condition and confidence | Produce the next useful action. A suggestion cannot execute itself |
+| `avoid_next_time[]` | Specific behavior to avoid, source, consequence and useful alternative | Respect an explicit request. “Maya rejected diagrams. Offer a live test instead.” |
+| `outcome_evidence[]` | Accepted or rejected step, reason in buyer's words, supporting event, owner and credit | Separate a booked demo, an attempted close, a signed sale and collected revenue |
+
+## 5. Phone experience
+
+**Navigation** — Today, Inbox, Team. One shared customer sheet opens from every surface. Dial pad, search, availability and Ask DEX are actions. The call screen, receptionist, lead card, post-call review and assistant are contextual views. Settings belong under the profile or Team. No separate acquisition or executive dashboard.
+
+| Surface | Primary action | Content and behavior |
+|---|---|---|
+| Today | Call, reply or fulfill the next promise | One prominent item with name, local time, reason now and the open question. Below it, overdue work, missed calls, unread replies, new assignments and upcoming appointments. Put a reason next to each priority |
+| Inbox | Continue a relationship | Search people, organizations, numbers and permitted notes. Show one contact timeline with per-deal filtering, calls, SMS/MMS, email threads, documents, commitments and appointments. Start a new contact or open the dial pad here |
+| Lead card | Prepare the next move | Show the short brief, change since last contact, important names, unanswered condition, due promise and one proposed question. Expand to full notes, quote, recording moment, history or correction |
+| Active call | Talk | Name, elapsed time, actual capture state, audio route, mute, hold, keypad, add note, bring in a closer and end. One optional static reference card. No live grading, scripts, pop-ups, whispering or scrolling transcript |
+| Wrap-up | Save and move on | Log immediately. Present proposed notes, changes, outcome and next action. One tap saves internal work when complete. A separate review shows recipients, channel, final text and attachments before a customer send. Allow manual entry and “Review later” |
+| Team | Get help or manage coverage | Availability, eligible teammates, handoff and assigned work. Managers see overdue promises, unowned records, idle deals, reassignment, production and private coaching by scope |
+| Ask DEX | Ask or delegate | Open from any tab. Use push-to-talk or text, show detected scope, answer with evidence and let the user inspect a proposed action. During a call, disable assistant microphone and audio output |
+
+**Queue rules** — Check tenant membership, active owner, channel permission, contact window, duplicate work and locks first. Deadline and active customer interaction outrank speculative scores. Pin a due callback over routine work. If a channel is blocked, offer a permitted internal action. Never leave a customer off the queue just because AI is unavailable. Highlight time-zone differences explicitly. Never dial automatically from a swipe or a notification.
+
+**Design** — Dark canvas `#090C12`, surface `#111621`, cyan action `#40D8EE` with dark text, emerald connection, amber review and coral failure or hang-up. Use the supplied digi-DEX mark at sign-in, a compact wordmark in the header and restrained branding in the app. One visually dominant action per state, 48 dp targets, readable text at 200% font size, TalkBack labels, high contrast, safe insets and optional motion. Preserve drafts and call state on rotation. Make offline, pending, blocked, rejected, failed, empty and stale states distinct. Never put notes, money or private details on the lock screen.
+
+**Onboarding** — Join an invited organization, select or verify the assigned business line, test microphone and notification readiness, and set availability. Managers configure teams, hours, mailbox, products, field packs, scripts, approved content, policies, budgets, calendar and escalation rules. Show demo and connected states unmistakably. Seed no fictional customers in a working organization.
+
+## 15. Original card contract
+
+Preserve the five original sections, all 70 original key paths, including the original spelling `occuredat`, account array item keys and `interested_in_IRA_rollover`. The original example values were illustrative. The contract below uses null for unknown scalars and empty arrays for no supported items. The illustrative account item shows its shape. Emit `accounts: []` if no accounts were disclosed. A missing boolean is unknown, not false. Numeric zero is an observation, not a placeholder.
+
+```json
+{
+  "prospect_details": {
+    "date_of_call": null,
+    "time_of_call": null,
+    "duration": null,
+    "name": null,
+    "email": null,
+    "phone_number": null,
+    "accounts": [
+      {
+        "type": null,
+        "value": null
+      }
+    ],
+    "address": null,
+    "family_details": {
+      "spouse": null,
+      "children": null
+    },
+    "work_history": {
+      "current_job": null,
+      "company": null,
+      "years_experience": null
+    },
+    "preferences": {
+      "preferred_metal": null,
+      "wants_home_delivery": null,
+      "interested_in_IRA_rollover": null
+    },
+    "call_summary": null,
+    "notes": null,
+    "financial_capability_level": null
+  },
+  "psychological_analysis": {
+    "hot_buttons": [],
+    "motivations": [],
+    "concerns": [],
+    "psychological_barriers": [],
+    "positive_responses": [],
+    "negative_responses": [],
+    "decision_making_process": null,
+    "trust_level": null,
+    "urgency_level": null,
+    "interest_level": null,
+    "tone_analysis": null,
+    "psychological_profile": null,
+    "sentiment_analysis": {
+      "overall_sentiment": null
+    },
+    "reason_for_interest": null,
+    "prospect_score": null,
+    "rationale": null
+  },
+  "custom_action_plan": {
+    "follow_up_date": null,
+    "urgency_creation": null,
+    "closing_strategy": null,
+    "emails_to_send": [],
+    "todo_list": [],
+    "rapport_building_suggestions": [],
+    "things_to_avoid": [],
+    "custom_urgency_strategy": null
+  },
+  "salesperson_performance_metrics": {
+    "speaking_time_distribution": {
+      "salesperson": null,
+      "prospect": null
+    },
+    "question_to_statement_ratio": null,
+    "closing_techniques_effectiveness": {
+      "attempted_closes": null,
+      "successful_closes": null
+    },
+    "additional_feedback": {
+      "strengths": null,
+      "weaknesses": null,
+      "coaching_recommendations": null
+    }
+  },
+  "follow_up_scheduling": {
+    "eventname": null,
+    "value1": null,
+    "value2": null,
+    "value3": null,
+    "occuredat": null
+  }
+}
+```

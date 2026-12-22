@@ -1,0 +1,226 @@
+{
+  "interactionId": "C2",
+  "chronology": [
+    {
+      "summary": "Maya reported price acceptance and specified a routing test.",
+      "evidence": [
+        {
+          "sourceId": "C2.1",
+          "quote": "Sam saw the quote. The setup price works. She won't sign until we see a Saturday call go to backup."
+        }
+      ]
+    },
+    {
+      "summary": "Alex explained routing. Maya asked to see it and rejected a diagram.",
+      "evidence": [
+        {
+          "sourceId": "C2.2",
+          "quote": "We can route it to a second rep."
+        },
+        {
+          "sourceId": "C2.3",
+          "quote": "Can you show us? A diagram won't do it."
+        }
+      ]
+    },
+    {
+      "summary": "Alex promised a plan. Maya gave a tentative window.",
+      "evidence": [
+        {
+          "sourceId": "C2.4",
+          "quote": "I'll send you a short test plan by three Pacific today."
+        },
+        {
+          "sourceId": "C2.5",
+          "quote": "Thursday morning might work. Let me ask Sam."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "fieldId": "decision_conditions",
+      "subjectId": "sam",
+      "topic": "setup",
+      "change": "resolve",
+      "statement": "Maya reports that setup price works.",
+      "basis": "reported_by_other",
+      "confidence": "high",
+      "why": "Price is no longer the reported blocker.",
+      "use": "Do not reopen price without new evidence.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C2.1",
+          "quote": "Sam saw the quote. The setup price works. She won't sign until we see a Saturday call go to backup."
+        }
+      ]
+    },
+    {
+      "fieldId": "decision_conditions",
+      "subjectId": "sam",
+      "topic": "routing test",
+      "change": "add",
+      "statement": "Sam wants to see a Saturday call reach backup, according to Maya.",
+      "basis": "reported_by_other",
+      "confidence": "high",
+      "why": "The signature depends on the demonstration.",
+      "use": "Use a live test.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C2.1",
+          "quote": "Sam saw the quote. The setup price works. She won't sign until we see a Saturday call go to backup."
+        }
+      ]
+    },
+    {
+      "fieldId": "objection_history",
+      "subjectId": "maya",
+      "topic": "routing test",
+      "change": "add",
+      "statement": "A verbal assurance did not satisfy the request for proof.",
+      "basis": "inferred",
+      "confidence": "medium",
+      "why": "Maya requested a demonstration after the explanation.",
+      "use": "Ask for the test criteria.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C2.2",
+          "quote": "We can route it to a second rep."
+        },
+        {
+          "sourceId": "C2.3",
+          "quote": "Can you show us? A diagram won't do it."
+        }
+      ]
+    },
+    {
+      "fieldId": "proof_preferences",
+      "subjectId": "maya",
+      "topic": "test format",
+      "change": "add",
+      "statement": "A diagram is insufficient.",
+      "basis": "stated",
+      "confidence": "high",
+      "why": "The requested proof is operational.",
+      "use": "Offer an observable demonstration.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C2.3",
+          "quote": "Can you show us? A diagram won't do it."
+        }
+      ]
+    },
+    {
+      "fieldId": "timing_basis",
+      "subjectId": "maya",
+      "topic": "demo time",
+      "change": "add",
+      "statement": "Thursday morning is tentative.",
+      "basis": "stated",
+      "confidence": "high",
+      "why": "Maya needs to ask Sam.",
+      "use": "Do not book until agreed.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C2.5",
+          "quote": "Thursday morning might work. Let me ask Sam."
+        }
+      ]
+    }
+  ],
+  "promises": [
+    {
+      "party": "team",
+      "action": "Send a short test plan",
+      "owner": "alex",
+      "timingWords": "by three Pacific today",
+      "recipient": "maya",
+      "evidence": [
+        {
+          "sourceId": "C2.4",
+          "quote": "I'll send you a short test plan by three Pacific today."
+        }
+      ]
+    },
+    {
+      "party": "buyer",
+      "action": "Ask Sam about Thursday",
+      "owner": "maya",
+      "timingWords": null,
+      "recipient": "sam",
+      "evidence": [
+        {
+          "sourceId": "C2.5",
+          "quote": "Thursday morning might work. Let me ask Sam."
+        }
+      ]
+    }
+  ],
+  "meeting": {
+    "status": "tentative",
+    "whenWords": "Thursday morning might work.",
+    "attendees": [],
+    "evidence": [
+      {
+        "sourceId": "C2.5",
+        "quote": "Thursday morning might work. Let me ask Sam."
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "action": "Email the test plan to Maya alone.",
+      "why": "Alex promised the plan. The buyer needs observable proof.",
+      "example": "Maya, here is how we can test the backup line together.",
+      "owner": "alex",
+      "when": "By 3 PM Pacific today",
+      "stopIf": "Already sent, restrictions changed or test not approved",
+      "evidence": [
+        {
+          "sourceId": "C2.1",
+          "quote": "Sam saw the quote. The setup price works. She won't sign until we see a Saturday call go to backup."
+        },
+        {
+          "sourceId": "C2.3",
+          "quote": "Can you show us? A diagram won't do it."
+        },
+        {
+          "sourceId": "C2.4",
+          "quote": "I'll send you a short test plan by three Pacific today."
+        },
+        {
+          "sourceId": "C1.4",
+          "quote": "Email it to me only. Don't text me."
+        }
+      ]
+    },
+    {
+      "action": "Offer a 15-minute test.",
+      "why": "Thursday is tentative and a diagram was rejected.",
+      "example": "Would Thursday at 10 Pacific work for you and Sam to try the call?",
+      "owner": "alex",
+      "when": "Before booking",
+      "stopIf": "An accepted time, decline or conflicting reply arrives",
+      "evidence": [
+        {
+          "sourceId": "C2.3",
+          "quote": "Can you show us? A diagram won't do it."
+        },
+        {
+          "sourceId": "C2.5",
+          "quote": "Thursday morning might work. Let me ask Sam."
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    "Whether Thursday works.",
+    "No direct statement from Sam.",
+    "Total budget unknown."
+  ]
+}

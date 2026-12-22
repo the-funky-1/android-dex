@@ -1,0 +1,106 @@
+{
+  "synthetic": true,
+  "orgId": "org-demo",
+  "dealId": "d1",
+  "timezone": "America/Los_Angeles",
+  "contact": {
+    "name": "Maya Chen",
+    "company": "Northline Dental",
+    "email": "maya@northline.example",
+    "phone": "+12135550103"
+  },
+  "capture": "authorized_synthetic_excerpts",
+  "events": [
+    {
+      "id": "C1",
+      "kind": "call",
+      "occurredAt": "2027-01-11T17:00:00Z",
+      "rep": "kelvin",
+      "turns": [
+        {
+          "id": "C1.1",
+          "offsetSeconds": 8,
+          "speaker": "maya",
+          "text": "On Saturdays, calls sit until Monday. By then some people have booked elsewhere."
+        },
+        {
+          "id": "C1.2",
+          "offsetSeconds": 23,
+          "speaker": "maya",
+          "text": "If setup is under $2,000, I'll put it in front of Sam. She signs."
+        },
+        {
+          "id": "C1.3",
+          "offsetSeconds": 38,
+          "speaker": "kelvin",
+          "text": "I'll email an itemized quote by four Pacific today."
+        },
+        {
+          "id": "C1.4",
+          "offsetSeconds": 49,
+          "speaker": "maya",
+          "text": "Email it to me only. Don't text me."
+        }
+      ]
+    },
+    {
+      "id": "E1",
+      "kind": "sent_item",
+      "occurredAt": "2027-01-11T23:10:00Z",
+      "speaker": "mail",
+      "text": "Sent Items contains the approved quote Q17 showing $1,800 setup. No delivery receipt."
+    },
+    {
+      "id": "H1",
+      "kind": "authorized_reassignment",
+      "occurredAt": "2027-01-12T18:58:00Z",
+      "owner": "alex",
+      "opener": "kelvin"
+    },
+    {
+      "id": "C2",
+      "kind": "call",
+      "occurredAt": "2027-01-12T19:00:00Z",
+      "rep": "alex",
+      "turns": [
+        {
+          "id": "C2.1",
+          "offsetSeconds": 12,
+          "speaker": "maya",
+          "text": "Sam saw the quote. The setup price works. She won't sign until we see a Saturday call go to backup."
+        },
+        {
+          "id": "C2.2",
+          "offsetSeconds": 26,
+          "speaker": "alex",
+          "text": "We can route it to a second rep."
+        },
+        {
+          "id": "C2.3",
+          "offsetSeconds": 32,
+          "speaker": "maya",
+          "text": "Can you show us? A diagram won't do it."
+        },
+        {
+          "id": "C2.4",
+          "offsetSeconds": 44,
+          "speaker": "alex",
+          "text": "I'll send you a short test plan by three Pacific today."
+        },
+        {
+          "id": "C2.5",
+          "offsetSeconds": 54,
+          "speaker": "maya",
+          "text": "Thursday morning might work. Let me ask Sam."
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "kind": "email",
+      "speaker": "maya",
+      "occurredAt": "2027-01-12T20:05:00Z",
+      "text": "Yes, Thursday the 14th at 10 AM Pacific for 15 minutes. Send the invite only to me."
+    }
+  ]
+}

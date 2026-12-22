@@ -1,0 +1,98 @@
+{
+  "prospect_details": {
+    "date_of_call": "2027-01-12",
+    "time_of_call": "11:00",
+    "duration": null,
+    "name": "Maya Chen",
+    "email": "maya@northline.example",
+    "phone_number": "+12135550103",
+    "accounts": [],
+    "address": null,
+    "family_details": {
+      "spouse": null,
+      "children": null
+    },
+    "work_history": {
+      "current_job": null,
+      "company": "Northline Dental",
+      "years_experience": null
+    },
+    "preferences": {
+      "preferred_metal": null,
+      "wants_home_delivery": null,
+      "interested_in_IRA_rollover": null
+    },
+    "call_summary": "Maya reported that Sam saw Q17 and that setup pricing works. A signature depends on seeing a missed Saturday call reach backup. Alex explained second-rep routing. Maya asked to watch it happen and rejected a diagram. Alex promised a test plan by 3 PM Pacific. Maya will ask Sam about Thursday morning. The call excerpts contain no exact agreement.",
+    "notes": "Proof requested. Price acceptable per Maya. Email only to Maya. Keep Sam off correspondence. No sales commitment or confirmed appointment.",
+    "financial_capability_level": null
+  },
+  "psychological_analysis": {
+    "hot_buttons": [
+      "Weekend callers may book elsewhere before Monday."
+    ],
+    "motivations": [
+      "Reach Saturday callers sooner."
+    ],
+    "concerns": [
+      "Will a missed call actually reach backup?"
+    ],
+    "psychological_barriers": [],
+    "positive_responses": [
+      "Setup price works per Maya."
+    ],
+    "negative_responses": [
+      "A diagram will not suffice."
+    ],
+    "decision_making_process": "Maya reviews, Sam signs according to Maya. A live test remains outstanding.",
+    "trust_level": null,
+    "urgency_level": null,
+    "interest_level": "Requested a demonstration. No buying commitment.",
+    "tone_analysis": null,
+    "psychological_profile": null,
+    "sentiment_analysis": {
+      "overall_sentiment": null
+    },
+    "reason_for_interest": "Avoid losing unanswered weekend calls.",
+    "prospect_score": 140,
+    "rationale": "Need 40, decision path 20, commercial fit 20, timing 20, reciprocal action 40. Sam reviewed Q17 according to Maya. This describes progress only. No final approval."
+  },
+  "custom_action_plan": {
+    "follow_up_date": null,
+    "urgency_creation": null,
+    "closing_strategy": "Ask what a successful test would settle. Maya requires observable proof. Example: If the backup answers, what else would you need to check?",
+    "emails_to_send": [
+      "Send the approved test plan to Maya only. She rejected a diagram. Example: Here is how we can test the backup line together."
+    ],
+    "todo_list": [
+      "Prepare test plan by 3 PM Pacific as promised. Example: List the two phones, who lets it ring and what the buyer will hear."
+    ],
+    "rapport_building_suggestions": [],
+    "things_to_avoid": [
+      "Avoid texting. Maya expressly declined SMS. Example: Keep the request in the authorized email thread."
+    ],
+    "custom_urgency_strategy": null
+  },
+  "salesperson_performance_metrics": {
+    "speaking_time_distribution": {
+      "salesperson": null,
+      "prospect": null
+    },
+    "question_to_statement_ratio": null,
+    "closing_techniques_effectiveness": {
+      "attempted_closes": null,
+      "successful_closes": null
+    },
+    "additional_feedback": {
+      "strengths": "Alex made a specific commitment with a deadline, giving Maya a clear next step.",
+      "weaknesses": "The explanation did not establish the test criteria. Maya still wanted to see the route work.",
+      "coaching_recommendations": "Agree on observable success because a description left the concern open. Example: If the backup answers while you are listening, what else would you need to check?"
+    }
+  },
+  "follow_up_scheduling": {
+    "eventname": "Maya Chen — confirm backup demonstration",
+    "value1": "Maya reports that Sam saw the $1,800 setup quote and price works. Sam signs. Remaining requirement is a live Saturday routing demonstration. Alex owes a plan by 3 PM Pacific.",
+    "value2": "Maya wants proof because missed calls can mean lost bookings. A diagram was rejected. Ask whether Thursday at 10 Pacific works for a live test. Example: Would you like to call the number yourself? Email only to Maya. Nothing is booked.",
+    "value3": null,
+    "occuredat": "2027-01-12T19:00:00Z"
+  }
+}

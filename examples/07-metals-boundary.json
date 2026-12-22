@@ -1,0 +1,11 @@
+{
+  "input": "I have $150,000 in my 401(k), but I’d only consider moving $20,000. I want to know what I’d receive if I sold it back.",
+  "expected": {
+    "reportedHoldingsUSD": 150000,
+    "possibleAllocationUSD": 20000,
+    "authorizedOrderUSD": null,
+    "availableCashUSD": null,
+    "requestedProof": "Approved resale illustration",
+    "visibility": "restricted"
+  }
+}

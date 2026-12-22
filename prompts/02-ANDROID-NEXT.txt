@@ -1,0 +1,19 @@
+Use one block at a time in the SAME Android project. Provide the referenced plan sections with the prompt as needed. Each step must preserve the working demo, compile or report an exact build blocker, run available tests and identify which checks still require devices or connected accounts. Never enter service credentials into the prompt.
+
+B — Android and secure connections
+Implement plan sections 8–10 on the client. One module and one activity. Add org-scoped repositories and separate authenticated mode. Ask for Firebase setup only when required. Bind user, org and device. Prove the Telnyx Android SDK artifact resolves and the app can initialize. Keep a reproducible Android Studio export path. Without a server, intentionally disable live calling rather than hardcoding a token. No duplicate CRM or parallel hosted backend in the Android target.
+
+C — Phone and ownership
+Implement an active call state owner outside Compose, push handling, background pickup, call actions and recovery. Show real connection and actual recording indicators. Integrate the in-app number, SMS/MMS, AI receptionist events and a named three-way transfer using the server. Reject SMS to restricted records. Keep the opener connected when a closer declines. Only switch owner with a verified join and explicit completion. Include manual wrap-up without analysis.
+
+D — Memory and coaching
+Use sections 2–5 and 15. Render server-provided lead cards and evidence, before/after changes, exact quotes, historical views, corrected claims, uncertain fields and the private follow-up strategy. Separate coaching from customer notes. Show ten dimensions only after hangup. Never invent speaker metrics. Run the two-call correction, account-amount boundary and unconfirmed-time tests. Protect sensitive views from unauthorized roles.
+
+E — Completion of work
+Use sections 6, 11 and 12. Connect the review queue, approved templates, artifact previews, person verification, email, calendar, reminders and approval status via the API. Show separate sent, failed and unknown statuses, explicit recipient lists and a draft invalidation notice. Test the reply-before-send, no-consent, reschedule, cancelled meeting, pricing-version and interrupted provider cases.
+
+F — Team and executive assistant
+Implement the remaining manager views, general assistant for voice and text, document and schedule support, scoped company reporting, lead-field editor and coaching access. No extra bottom tabs. Show permission failures and evidence for answers. Test revocation and cross-tenant data. Report all twelve required modules individually as simulated, built, device tested, provider tested or blocked.
+
+G — Validate and export
+Use all 20 cases in section 14. Run the applicable Gradle and device tasks, provide exact evidence, capture phone layouts and accessible large-text states, check APK secrets, and provide ZIP export and operational setup instructions. Separate a successful build from a working live integration. Do not publish or contact real customers.

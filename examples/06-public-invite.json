@@ -1,0 +1,9 @@
+{
+  "subject": "Backup call test",
+  "attendees": [
+    "maya@northline.example"
+  ],
+  "startUtc": "2027-01-14T18:00:00Z",
+  "endUtc": "2027-01-14T18:15:00Z",
+  "agenda": "Place a test call, let the first phone ring out and check whether the backup answers."
+}

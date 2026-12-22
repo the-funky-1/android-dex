@@ -1,0 +1,158 @@
+{
+  "interactionId": "C1",
+  "chronology": [
+    {
+      "summary": "Weekend delays cost bookings. Maya would take an offer below the setup threshold to the signer.",
+      "evidence": [
+        {
+          "sourceId": "C1.1",
+          "quote": "On Saturdays, calls sit until Monday. By then some people have booked elsewhere."
+        },
+        {
+          "sourceId": "C1.2",
+          "quote": "If setup is under $2,000, I'll put it in front of Sam. She signs."
+        }
+      ]
+    },
+    {
+      "summary": "Kelvin promised a quote. Maya limited the channel and recipient.",
+      "evidence": [
+        {
+          "sourceId": "C1.3",
+          "quote": "I'll email an itemized quote by four Pacific today."
+        },
+        {
+          "sourceId": "C1.4",
+          "quote": "Email it to me only. Don't text me."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "fieldId": "reason_for_change",
+      "subjectId": "maya",
+      "topic": "weekend loss",
+      "change": "add",
+      "statement": "Some weekend inquiries book elsewhere by Monday.",
+      "basis": "stated",
+      "confidence": "high",
+      "why": "The problem is response time.",
+      "use": "Demonstrate weekend coverage.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C1.1",
+          "quote": "On Saturdays, calls sit until Monday. By then some people have booked elsewhere."
+        }
+      ]
+    },
+    {
+      "fieldId": "review_conditions",
+      "subjectId": "maya",
+      "topic": "setup",
+      "change": "add",
+      "statement": "Below $2,000 earns review only.",
+      "basis": "stated",
+      "confidence": "high",
+      "why": "The threshold does not authorize a purchase.",
+      "use": "Separate the setup cost on the quote.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C1.2",
+          "quote": "If setup is under $2,000, I'll put it in front of Sam. She signs."
+        }
+      ]
+    },
+    {
+      "fieldId": "decision_roles",
+      "subjectId": "sam",
+      "topic": "signer",
+      "change": "add",
+      "statement": "Maya identifies Sam as the signer.",
+      "basis": "reported_by_other",
+      "confidence": "high",
+      "why": "Approval is still needed.",
+      "use": "Ask Maya what Sam will evaluate.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C1.2",
+          "quote": "If setup is under $2,000, I'll put it in front of Sam. She signs."
+        }
+      ]
+    },
+    {
+      "fieldId": "contact_rules",
+      "subjectId": "maya",
+      "topic": "channels",
+      "change": "add",
+      "statement": "Email Maya alone. No text messages.",
+      "basis": "stated",
+      "confidence": "high",
+      "why": "Other recipients and SMS are excluded.",
+      "use": "Enforce the restriction now.",
+      "visibility": "deal_team",
+      "evidence": [
+        {
+          "sourceId": "C1.4",
+          "quote": "Email it to me only. Don't text me."
+        }
+      ]
+    }
+  ],
+  "promises": [
+    {
+      "party": "team",
+      "action": "Email itemized quote",
+      "owner": "kelvin",
+      "timingWords": "by four Pacific today",
+      "recipient": "maya",
+      "evidence": [
+        {
+          "sourceId": "C1.3",
+          "quote": "I'll email an itemized quote by four Pacific today."
+        },
+        {
+          "sourceId": "C1.4",
+          "quote": "Email it to me only. Don't text me."
+        }
+      ]
+    }
+  ],
+  "meeting": {
+    "status": "none",
+    "whenWords": null,
+    "attendees": [],
+    "evidence": []
+  },
+  "recommendations": [
+    {
+      "action": "Send approved itemized quote to Maya alone.",
+      "why": "The setup threshold only earns review.",
+      "example": "Here is the setup fee separately. What else will Sam check?",
+      "owner": "kelvin",
+      "when": "By 4 PM Pacific today",
+      "stopIf": "Already fulfilled or recipient blocked",
+      "evidence": [
+        {
+          "sourceId": "C1.2",
+          "quote": "If setup is under $2,000, I'll put it in front of Sam. She signs."
+        },
+        {
+          "sourceId": "C1.3",
+          "quote": "I'll email an itemized quote by four Pacific today."
+        },
+        {
+          "sourceId": "C1.4",
+          "quote": "Email it to me only. Don't text me."
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    "Total budget unknown.",
+    "No permission to contact Sam."
+  ]
+}

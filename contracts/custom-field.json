@@ -1,0 +1,28 @@
+{
+  "fieldId": "proof_that_would_change_the_answer",
+  "version": 1,
+  "label": "What proof would change the answer?",
+  "scope": "deal_participant",
+  "type": "structured_group",
+  "allowedValues": {
+    "condition": "string",
+    "evidenceWanted": "string",
+    "satisfied": "boolean_or_null"
+  },
+  "extractionQuestion": "What did the buyer ask to see before proceeding?",
+  "positiveExample": "I need to see the call reach the second phone.",
+  "counterexample": "Seller says that the feature works.",
+  "evidenceRequired": true,
+  "sensitivity": "deal_team",
+  "whoCanRead": [
+    "assigned_rep",
+    "granted_manager"
+  ],
+  "whoCanConfirm": [
+    "assigned_rep",
+    "granted_manager"
+  ],
+  "reviewAfterDays": 30,
+  "mergeRule": "require_explicit_buyer_evidence_to_resolve",
+  "displayWhen": "open_or_disputed"
+}

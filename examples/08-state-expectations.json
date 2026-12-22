@@ -1,0 +1,36 @@
+{
+  "C1": {
+    "owner": "kelvin",
+    "smsAllowed": false,
+    "emailsTo": [
+      "maya"
+    ],
+    "priceState": "review_threshold_only",
+    "signerReported": "sam",
+    "quoteDue": "2027-01-12T00:00:00Z",
+    "confirmedMeetings": 0
+  },
+  "E1": {
+    "quoteSent": true,
+    "receiptConfirmed": false,
+    "quoteSetupUSD": 1800
+  },
+  "C2": {
+    "owner": "alex",
+    "smsAllowed": false,
+    "priceState": "accepted_as_reported",
+    "routingTest": "open",
+    "testPlanDue": "2027-01-12T23:00:00Z",
+    "confirmedMeetings": 0,
+    "score": 140
+  },
+  "E2": {
+    "confirmedMeetings": 1,
+    "inviteOnly": [
+      "maya"
+    ],
+    "testPlanFulfilled": false,
+    "routingTest": "open",
+    "score": 160
+  }
+}
